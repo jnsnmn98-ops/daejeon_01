@@ -1,0 +1,15 @@
+# 환경 변수와 비밀 정보
+.env
+.env.*
+*.key
+*.pem
+*.p12
+secrets/
+*secret*
+*secrets*
+
+# 보안 점검에서 올리면 안 된다고 정한 파일
+dotonbori_deer.jpg
+
+# macOS 자동 생성 파일
+.DS_Store

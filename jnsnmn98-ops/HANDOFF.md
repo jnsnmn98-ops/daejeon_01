@@ -1,0 +1,98 @@
+# HANDOFF
+
+폰이나 클라우드에서 이어서 작업할 때 이 파일부터 읽는다. 작업을 마칠 때마다 갱신한다.
+
+## 마지막 갱신
+- 날짜: 2026-11-04
+- 근거: `claude-team-kit/`의 작업 기록(docs/ai-team/runs), 원본 폴더의 git 커밋 4개, 2026-11-03~04 보안 점검·복사·업로드 작업
+
+## 프로젝트 목적
+Claude Code 메인 대화를 총괄로 두고 업무팀 11개와 검수자 11개(서브에이전트)가 일하는 "AI 팀 키트"를 만들고, 그 팀으로 실제 결과물을 만든다. 결과물은 로지텍 입점 제안서다. 성수동 팝업스토어 입점 MD와 온라인 기획전 MD에게 보여 줄 웹 제안서와 슬라이드 덱을 만든다.
+
+## 한 일 (날짜순)
+| 날짜 | 작업 ID | 한 일 |
+|---|---|---|
+| 10/29 | R-01 | 팀 키트 문서와 실행 방법을 읽기 전용으로 조사 |
+| 10/29 | R-02 | 조사에서 찾은 설정 문서 불일치 수정 |
+| 10/29 | R-03 | 로지텍 입점 제안서 첫 시안 v0.1 (logitech.com/ko-kr 자료 기반) |
+| 10/29 | R-04 | 외부 몰 구매자 리뷰 조사로 퍼소나·여정 보강 |
+| 10/29 | R-05 | 제안서 v0.2 (Codex로 작업) |
+| 10/29 | R-06 | UI 개선 v0.3 (모션, 그래프, 반응형) |
+| 10/29 | R-07 | Best Buy 리뷰 24건 추가 조사, v0.4 |
+| 10/29 | R-08 | 애플 홈페이지 참고 UI 개편, "한눈에" 섹션 |
+| 10/29 | R-09 | 히어로·카테고리 클릭 이동, 카테고리 목록, v0.7 (제품 24개, 리뷰 118건) |
+| 10/30 | R-10 | 슬라이드 덱 v1.1 10장 (Paperlogy 폰트) |
+| 10/30 | R-11 | 최종 덱 deck-final.html v3.0 (ORBIT 컨셉 15장). 개발 도중 사용자가 중단 |
+| 10/31 | - | 서브에이전트 정의 묶음(subagent-definitions.zip) |
+| 11/01 | - | 입점 제안 덱 스킬(brand-entry-proposal-deck) |
+| 11/03 | - | daejeon_01 Fork를 내려받고 공개 전 보안 점검 (비밀번호·키·연락처 없음) |
+| 11/04 | - | daejeon_01에 CLAUDE.md, .gitignore를 만들고 이 폴더에 claude-team-kit 복사 (개인 사진 1장과 .git 제외) |
+| 11/04 | - | 복사본에서 배틀로얄 게임(battle-royale 폴더, 작업 기록 R-12) 삭제. 원본 폴더에는 남아 있음 |
+| 11/04 | - | 민감정보 재검사 후 첫 커밋, 내 Fork에 업로드 |
+
+## 현재 진행 상태
+### 끝난 것
+- AI 팀 키트: 에이전트 22개, 정책 문서, 기록 템플릿
+- 로지텍 웹 제안서 v0.7 (`proposal/index.html`)
+- 슬라이드 덱 v1.1 (`proposal/deck.html`). 단 2차 QA와 최종 감사는 하지 않았다
+- 입점 제안 덱 스킬
+- daejeon_01로 복사, 공개 전 보안 점검, 내 Fork에 업로드
+
+### 하는 중
+- 최종 덱 `proposal/deck-final.html`: 요청 11개를 반영한 코드가 있지만 개발이 중단된 시점의 저장본이다. 개발 결과 보고, 검수, QA, 최종 감사를 거치지 않았다
+
+### 아직 안 한 것
+- 제안 대상 운영사·몰 확정
+- 외부 전달 전 법무 확인
+- 사내 매출·VOC 자료 반영 (자료 없음)
+
+## 다음에 할 일 (우선순위)
+1. `deck-final.html` 화면 확인 → 개발 검수·QA → 수정 → 최종 감사
+2. 제안 대상 운영사·몰 확정
+3. 외부 전달 전 법무 확인
+4. 작업을 마칠 때마다 민감정보 검사 → 커밋 → 내 Fork에 push (사용자 승인 후)
+5. `deck.html` v1.1의 2차 QA·최종 감사를 할지, 최종본을 deck-final로 정리할지 결정
+
+## 지켜야 할 규칙
+### 저장소 규칙 (daejeon_01/CLAUDE.md)
+- 이 저장소는 Public이라서 누구나 볼 수 있다.
+- 비밀번호, API 키, 토큰, .env, 개인정보, 고객 자료는 어떤 파일에도 쓰거나 커밋하지 않는다.
+- 작업은 `jnsnmn98-ops/` 안에서만 한다.
+- 커밋과 push 전에 민감정보가 없는지 먼저 검사해서 보고한다.
+- 작업을 마치면 이 HANDOFF.md를 갱신한다.
+
+### 말투와 형식 (claude-team-kit/CLAUDE.md)
+- 모르는 것은 미확인이라고 쓴다. 사실, 추론, 제안, 가정, 미확인, 상충을 구분한다.
+- 출처, 수치, 인용, 실행 로그를 지어내지 않는다. 하지 않은 확인을 했다고 쓰지 않는다.
+- 작업마다 `docs/ai-team/runs/<작업ID>/`에 브리프, 근거, 검수, 결정 기록을 남긴다. 템플릿은 `docs/ai-team/templates/`에 있다.
+- 최종 보고는 완료한 내용 / 실제 검증과 근거 / 미확인·미검증 / 남은 문제 / 필요한 결정 / 결과물 순서로 쓴다.
+- 제안서 폰트는 Paperlogy. 우주 테마, 그라데이션, 장 전환 모션 등 사용자 지정 사항은 `.claude/skills/brand-entry-proposal-deck/references/logitech-project.md`에 있다.
+
+### 건드리면 안 되는 파일
+- `daejeon_01/readme.md` (원본 저장소의 안내문)
+- daejeon_01 안의 다른 사람 폴더
+- `proposal/deck-v2.0.html` (사용자가 준 베이스, 수정 금지로 보존)
+- 원본 작업 폴더 `~/Desktop/claude-team-kit` (복사본에서만 작업)
+- `dotonbori_deer.jpg`는 올리지 않는다 (.gitignore에 있음)
+
+## 파일별 역할
+| 위치 | 역할 |
+|---|---|
+| `HANDOFF.md` | 이 인수인계 문서 |
+| `README.md` | 프로젝트 짧은 소개 |
+| `claude-team-kit/CLAUDE.md` | AI 팀 공통 지침 (사실성 원칙, 운영 순서) |
+| `claude-team-kit/README.md` | 팀 키트 설치와 사용 방법 |
+| `claude-team-kit/VERIFICATION.md` | 에이전트 정의 22개 점검 결과 |
+| `claude-team-kit/CONTINUE-PROMPT.txt`, `README-CONTINUE.txt`, `WINDOWS-START.txt` | 다른 컴퓨터에서 제안서 작업을 이어갈 때의 안내 (예전 버전 기준) |
+| `claude-team-kit/.claude/agents/` | 업무팀 11개 + 검수자 11개 정의 |
+| `claude-team-kit/.claude/skills/brand-entry-proposal-deck/` | 입점 제안 덱 스킬과 로지텍 프로젝트 현황 |
+| `claude-team-kit/.claude/launch.json` | 원본 컴퓨터 전용 미리보기 서버 설정 |
+| `claude-team-kit/docs/ai-team/*.md` | 조직표, 근거·검수 정책, 작업 흐름 |
+| `claude-team-kit/docs/ai-team/templates/` | 작업 기록 양식 6개 |
+| `claude-team-kit/docs/ai-team/runs/` | 작업 기록 R-01 ~ R-11 |
+| `claude-team-kit/proposal/index.html` | 웹 제안서 v0.7 |
+| `claude-team-kit/proposal/deck.html` | 슬라이드 덱 v1.1 |
+| `claude-team-kit/proposal/deck-v2.0.html` | 사용자가 준 덱 베이스 (보존) |
+| `claude-team-kit/proposal/deck-final.html` | 최종 덱 v3.0 (검수 전) |
+| `claude-team-kit/proposal/catalog.json`, `reviews.json` | 제품 카탈로그와 리뷰 원자료 |
+| `claude-team-kit/*.zip`, `*.skill` | 덱 v1.1 묶음, 에이전트 정의 묶음, 스킬 묶음 |
