@@ -1,3 +1,79 @@
+<p align="center">
+  <img src="assets/banner.svg" alt="만들고, 써 보고, 고친 것들. K-뉴딜 아카데미 · CJ올리브네트웍스 AX Native Bootcamp 1기에서 만든 프로젝트 10개" width="100%">
+</p>
+
+<p align="center">
+  수업하면서 만든 프로젝트를 한곳에 모았어요. 카드를 누르면 그 프로젝트 폴더로 가요.<br>
+  <sub><b>열기 ↗</b>는 지금 바로 써 볼 수 있는 공개 페이지, <b>비공개 · 캡처만</b>은 화면과 소개만 있는 프로젝트예요.</sub>
+</p>
+
+<br>
+
+<!-- PROJECTS:START -->
+<p align="center">
+  <a href="01-광고영상-제작-작업실/"><img src="assets/cards/01.webp" alt="01 광고영상 제작 작업실: 남의 광고를 참고해 첫 3초를 정하고, 전체 콘티까지 짜서 팀장과 함께 쓰는 작업실" width="49%"></a>
+  <a href="02-한끗-팀-해커톤/"><img src="assets/cards/02.webp" alt="02 한끗: 알바 제안을 받은 청년에게, 지원이 줄어든 뒤 실제로 남는 돈을 계산해 주는 서비스" width="49%"></a>
+</p>
+<p align="center">
+  <a href="01-광고영상-제작-작업실/"><img src="assets/btn/more.webp" alt="광고영상 제작 작업실 자세히 보기" width="24.2%"></a>
+  <a href="https://claude.ai/artifact/9n9eLnq8bKQxhgsb1G9C7U"><img src="assets/btn/open.webp" alt="광고영상 제작 작업실 열기" width="24.2%"></a>
+  <a href="02-한끗-팀-해커톤/"><img src="assets/btn/more.webp" alt="한끗 자세히 보기" width="24.2%"></a>
+  <a href="https://jihosw.github.io/Hackathon/"><img src="assets/btn/open.webp" alt="한끗 열기" width="24.2%"></a>
+</p>
+<br>
+<p align="center">
+  <a href="03-영상-에이전트-팀/"><img src="assets/cards/03.webp" alt="03 영상 에이전트 팀: 디렉터 하나와 전문 에이전트 11개가 광고 영상을 기획하는 팀, 일한 기록을 다시 보는 관제실" width="49%"></a>
+  <a href="04-메디큐브-포트폴리오/"><img src="assets/cards/04.webp" alt="04 메디큐브 제로 모공 패드: 리뷰 약 160건, 인터뷰, 브랜드 광고 20개로 타깃을 찾고 숏폼 소재까지 이어 간 포트폴리오" width="49%"></a>
+</p>
+<p align="center">
+  <a href="03-영상-에이전트-팀/"><img src="assets/btn/more.webp" alt="영상 에이전트 팀 자세히 보기" width="24.2%"></a>
+  <a href="https://jnsnmn98-ops.github.io/agent-ops-dashboard/"><img src="assets/btn/open.webp" alt="영상 에이전트 팀 열기" width="24.2%"></a>
+  <a href="04-메디큐브-포트폴리오/"><img src="assets/btn/more.webp" alt="메디큐브 제로 모공 패드 자세히 보기" width="24.2%"></a>
+  <a href="04-메디큐브-포트폴리오/"><img src="assets/btn/private.webp" alt="메디큐브 제로 모공 패드 비공개 · 캡처만" width="24.2%"></a>
+</p>
+<br>
+<p align="center">
+  <a href="05-스너글-숏폼-기획서/"><img src="assets/cards/05.webp" alt="05 두 손, 다른 박자: 스너글 섬유탈취제를 손마다 다른 박자로 보여 주는 15초 숏폼 촬영 기획서와 시안 영상" width="49%"></a>
+  <a href="06-ORBIT-로지텍-제안서/"><img src="assets/cards/06.webp" alt="06 ORBIT: 로지텍 제품 24개를 하루의 다섯 순간으로 묶어 셋업을 제안하는 15장짜리 제안서" width="49%"></a>
+</p>
+<p align="center">
+  <a href="05-스너글-숏폼-기획서/"><img src="assets/btn/more.webp" alt="두 손, 다른 박자 자세히 보기" width="24.2%"></a>
+  <a href="https://claude.ai/artifact/8gmi8EPEua8waTtYNdU1Ry"><img src="assets/btn/open.webp" alt="두 손, 다른 박자 열기" width="24.2%"></a>
+  <a href="06-ORBIT-로지텍-제안서/"><img src="assets/btn/more.webp" alt="ORBIT 자세히 보기" width="24.2%"></a>
+  <a href="jnsnmn98-ops/claude-team-kit/proposal/deck-final.html"><img src="assets/btn/file.webp" alt="ORBIT 덱 파일 받기" width="24.2%"></a>
+</p>
+<br>
+<p align="center">
+  <a href="07-SCRAPSHOT/"><img src="assets/cards/07.webp" alt="07 SCRAPSHOT: 반 친구들과 실시간 순위로 겨루는 오락실식 횡스크롤 런앤건 슈팅" width="49%"></a>
+  <a href="08-퇴마무쌍/"><img src="assets/cards/08.webp" alt="08 퇴마무쌍: 자동으로 공격하며 동틀 때까지 버티는 픽셀 아트 서바이버류 웹게임" width="49%"></a>
+</p>
+<p align="center">
+  <a href="07-SCRAPSHOT/"><img src="assets/btn/more.webp" alt="SCRAPSHOT 자세히 보기" width="24.2%"></a>
+  <a href="https://scrap-city.deungbul.workers.dev/"><img src="assets/btn/open.webp" alt="SCRAPSHOT 열기" width="24.2%"></a>
+  <a href="08-퇴마무쌍/"><img src="assets/btn/more.webp" alt="퇴마무쌍 자세히 보기" width="24.2%"></a>
+  <a href="08-퇴마무쌍/"><img src="assets/btn/private.webp" alt="퇴마무쌍 비공개 · 캡처만" width="24.2%"></a>
+</p>
+<br>
+<p align="center">
+  <a href="09-등불지기-키우기/"><img src="assets/cards/09.webp" alt="09 등불지기 키우기: 작은 빛 하나가 거대한 여정이 되는 픽셀 방치형 성장 게임, 구글 로그인과 공유 랭킹" width="49%"></a>
+  <a href="10-블로그-카드뉴스/"><img src="assets/cards/10.webp" alt="10 블로그 · 카드뉴스: 조사, 글쓰기, 이미지, 마무리를 에이전트에게 나눠 맡겨 만드는 블로그 글과 인스타 카드뉴스" width="49%"></a>
+</p>
+<p align="center">
+  <a href="09-등불지기-키우기/"><img src="assets/btn/more.webp" alt="등불지기 키우기 자세히 보기" width="24.2%"></a>
+  <a href="https://lantern-keeper-idle.deungbul.workers.dev/"><img src="assets/btn/open.webp" alt="등불지기 키우기 열기" width="24.2%"></a>
+  <a href="10-블로그-카드뉴스/"><img src="assets/btn/more.webp" alt="블로그 · 카드뉴스 자세히 보기" width="24.2%"></a>
+  <a href="https://github.com/jnsnmn98-ops/blog"><img src="assets/btn/repo.webp" alt="블로그 · 카드뉴스 저장소 열기" width="24.2%"></a>
+</p>
+<br>
+<!-- PROJECTS:END -->
+
+<p align="center"><sub>화면 속 사람 이름은 가명이에요. 브랜드 제안서와 광고 기획은 수업 과제이며, 해당 브랜드와 관계없어요.<br>예전 작업 폴더 <a href="jnsnmn98-ops/">jnsnmn98-ops/</a>에는 에이전트 팀 키트와 ORBIT 덱 원본이 그대로 있어요.</sub></p>
+
+---
+
+<details>
+<summary>L.L.M Academy 대전 1기 원본 안내문</summary>
+
 # L.L.M Academy - 대전 1기
 
 본 Repository는 L.L.M Academy 대전 1기 수강생들의 프로젝트 수행을 위한 공간입니다.
@@ -16,3 +92,5 @@
 - 본 Repository 및 Fork한 Repository는 Public으로 외부에 공개됩니다.
 - 개인정보, 비밀번호, API Key 등 민감한 정보는 업로드하지 마세요.
 - 프로젝트별 제출 및 평가 방식은 담당 강사의 안내를 따릅니다.
+
+</details>
