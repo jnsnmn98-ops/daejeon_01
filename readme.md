@@ -66,11 +66,11 @@
 </p>
 <br>
 <p align="center">
-  <a href="11-존슨빌-브랏-광고/"><img src="assets/cards/11.webp" alt="11 토요일 저녁엔, 톡!: 지친 평일, 카톡 한 통, 토요일 옥상 바비큐. 존슨빌 브랏 한 입에 맥주 축제가 되는 41초 세로 광고 시안" width="49%"></a>
+  <a href="11-존슨빌-브랏-광고/"><img src="assets/cards/11.webp" alt="11 존슨빌 광고: 지친 평일, 카톡 한 통, 토요일 옥상 바비큐. 존슨빌 브랏 한 입에 맥주 축제가 되는 41초 세로 광고 시안" width="49%"></a>
 </p>
 <p align="center">
-  <a href="11-존슨빌-브랏-광고/"><img src="assets/btn/more.webp" alt="토요일 저녁엔, 톡! 자세히 보기" width="24.2%"></a>
-  <a href="11-존슨빌-브랏-광고/존슨빌_브랏_광고_41초.mp4"><img src="assets/btn/video.webp" alt="토요일 저녁엔, 톡! 영상 파일 받기" width="24.2%"></a>
+  <a href="11-존슨빌-브랏-광고/"><img src="assets/btn/more.webp" alt="존슨빌 광고 자세히 보기" width="24.2%"></a>
+  <a href="11-존슨빌-브랏-광고/존슨빌_브랏_광고_41초.mp4"><img src="assets/btn/video.webp" alt="존슨빌 광고 영상 파일 받기" width="24.2%"></a>
 </p>
 <br>
 <!-- PROJECTS:END -->
