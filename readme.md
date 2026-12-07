@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="만들고, 써 보고, 고친 것들. K-뉴딜 아카데미 · CJ올리브네트웍스 AX Native Bootcamp 1기에서 만든 프로젝트 11개" width="100%">
+  <img src="assets/banner.svg" alt="만들고, 써 보고, 고친 것들. K-뉴딜 아카데미 · CJ올리브네트웍스 AX Native Bootcamp 1기에서 만든 프로젝트 11개와 그 전에 만든 모션그래픽 영상 3편" width="100%">
 </p>
 
 <p align="center">
-  수업하면서 만든 프로젝트를 한곳에 모았어요. 카드를 누르면 그 프로젝트 폴더로 가요.<br>
-  <sub><b>열기 ↗</b>는 지금 바로 써 볼 수 있는 공개 페이지, <b>비공개 · 캡처만</b>은 화면과 소개만 있는 프로젝트예요.</sub>
+  수업하면서 만든 프로젝트와, 그 전에 만든 모션그래픽 영상(12~14)을 한곳에 모았어요. 카드를 누르면 그 프로젝트 폴더로 가요.<br>
+  <sub><b>열기 ↗</b>는 지금 바로 써 볼 수 있는 공개 페이지, <b>비공개 · 캡처만</b>은 화면과 소개만 있는 프로젝트, <b>유튜브 ↗</b>는 유튜브에 올린 영상이에요.</sub>
 </p>
 
 <br>
@@ -67,15 +67,29 @@
 <br>
 <p align="center">
   <a href="11-존슨빌-브랏-광고/"><img src="assets/cards/11.webp" alt="11 존슨빌 광고: 지친 평일, 카톡 한 통, 토요일 옥상 바비큐. 존슨빌 브랏 한 입에 맥주 축제가 되는 41초 세로 광고 시안" width="49%"></a>
+  <a href="12-WISE-STORE-앱-광고/"><img src="assets/cards/12.webp" alt="12 WISE STORE 앱 광고: 여러 편의점의 상품 정보를 한곳에 모아 보는 가상 앱을 소개하는 30초 모션그래픽 광고" width="49%"></a>
 </p>
 <p align="center">
   <a href="11-존슨빌-브랏-광고/"><img src="assets/btn/more.webp" alt="존슨빌 광고 자세히 보기" width="24.2%"></a>
   <a href="11-존슨빌-브랏-광고/존슨빌_브랏_광고_41초.mp4"><img src="assets/btn/video.webp" alt="존슨빌 광고 영상 파일 받기" width="24.2%"></a>
+  <a href="12-WISE-STORE-앱-광고/"><img src="assets/btn/more.webp" alt="WISE STORE 앱 광고 자세히 보기" width="24.2%"></a>
+  <a href="https://youtu.be/7v-jHQIdMHA"><img src="assets/btn/yt.webp" alt="WISE STORE 앱 광고 유튜브에서 보기" width="24.2%"></a>
+</p>
+<br>
+<p align="center">
+  <a href="13-청년도전지원사업-홍보영상/"><img src="assets/cards/13.webp" alt="13 청년도전지원사업 홍보 영상: 지원 대상과 참여수당, 지역별 현황을 일러스트와 지도로 풀어낸 1분 47초 모션그래픽" width="49%"></a>
+  <a href="14-소방-시민안전-공모전/"><img src="assets/cards/14.webp" alt="14 소방 시민안전 공모전: 119 장난 전화를 이제는 멈춰야 할 때라고 말하는 19초 모션그래픽" width="49%"></a>
+</p>
+<p align="center">
+  <a href="13-청년도전지원사업-홍보영상/"><img src="assets/btn/more.webp" alt="청년도전지원사업 홍보 영상 자세히 보기" width="24.2%"></a>
+  <a href="https://youtu.be/rbkrOSu-d04"><img src="assets/btn/yt.webp" alt="청년도전지원사업 홍보 영상 유튜브에서 보기" width="24.2%"></a>
+  <a href="14-소방-시민안전-공모전/"><img src="assets/btn/more.webp" alt="소방 시민안전 공모전 자세히 보기" width="24.2%"></a>
+  <a href="https://youtu.be/_DnkUpwv-oU"><img src="assets/btn/yt.webp" alt="소방 시민안전 공모전 유튜브에서 보기" width="24.2%"></a>
 </p>
 <br>
 <!-- PROJECTS:END -->
 
-<p align="center"><sub>화면 속 사람 이름은 가명이에요. 브랜드 제안서와 광고는 수업 과제 · 개인 시안이며, 해당 브랜드와 관계없어요.<br>예전 작업 폴더 <a href="jnsnmn98-ops/">jnsnmn98-ops/</a>에는 에이전트 팀 키트와 ORBIT 덱 원본이 그대로 있어요.</sub></p>
+<p align="center"><sub>화면 속 사람 이름은 가명이에요. 수업 중 만든 브랜드 제안서와 광고는 수업 과제 · 개인 시안이며, 해당 브랜드와 관계없어요.<br>예전 작업 폴더 <a href="jnsnmn98-ops/">jnsnmn98-ops/</a>에는 에이전트 팀 키트와 ORBIT 덱 원본이 그대로 있어요.</sub></p>
 
 ---
 
