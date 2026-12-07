@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="만들고, 써 보고, 고친 것들. K-뉴딜 아카데미 · CJ올리브네트웍스 AX Native Bootcamp 1기에서 만든 프로젝트 10개" width="100%">
+  <img src="assets/banner.svg" alt="만들고, 써 보고, 고친 것들. K-뉴딜 아카데미 · CJ올리브네트웍스 AX Native Bootcamp 1기에서 만든 프로젝트 11개" width="100%">
 </p>
 
 <p align="center">
@@ -65,9 +65,17 @@
   <a href="https://github.com/jnsnmn98-ops/blog"><img src="assets/btn/repo.webp" alt="블로그 · 카드뉴스 저장소 열기" width="24.2%"></a>
 </p>
 <br>
+<p align="center">
+  <a href="11-존슨빌-브랏-광고/"><img src="assets/cards/11.webp" alt="11 토요일 저녁엔, 톡!: 지친 평일, 카톡 한 통, 토요일 옥상 바비큐. 존슨빌 브랏 한 입에 맥주 축제가 되는 41초 세로 광고 시안" width="49%"></a>
+</p>
+<p align="center">
+  <a href="11-존슨빌-브랏-광고/"><img src="assets/btn/more.webp" alt="토요일 저녁엔, 톡! 자세히 보기" width="24.2%"></a>
+  <a href="11-존슨빌-브랏-광고/존슨빌_브랏_광고_41초.mp4"><img src="assets/btn/video.webp" alt="토요일 저녁엔, 톡! 영상 파일 받기" width="24.2%"></a>
+</p>
+<br>
 <!-- PROJECTS:END -->
 
-<p align="center"><sub>화면 속 사람 이름은 가명이에요. 브랜드 제안서와 광고 기획은 수업 과제이며, 해당 브랜드와 관계없어요.<br>예전 작업 폴더 <a href="jnsnmn98-ops/">jnsnmn98-ops/</a>에는 에이전트 팀 키트와 ORBIT 덱 원본이 그대로 있어요.</sub></p>
+<p align="center"><sub>화면 속 사람 이름은 가명이에요. 브랜드 제안서와 광고는 수업 과제 · 개인 시안이며, 해당 브랜드와 관계없어요.<br>예전 작업 폴더 <a href="jnsnmn98-ops/">jnsnmn98-ops/</a>에는 에이전트 팀 키트와 ORBIT 덱 원본이 그대로 있어요.</sub></p>
 
 ---
 
