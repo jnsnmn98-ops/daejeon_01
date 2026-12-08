@@ -11,6 +11,14 @@
 
 <!-- PROJECTS:START -->
 <p align="center">
+  <a href="16-워드-메일-자동화/"><img src="assets/cards/16.webp" alt="16 워드·메일 자동화: 엑셀 명단이나 메모 글로 사람마다 워드 문서를 만들어 메일로 보내는 촬영 현장 도구" width="49%"></a>
+</p>
+<p align="center">
+  <a href="16-워드-메일-자동화/"><img src="assets/btn/more.webp" alt="워드·메일 자동화 자세히 보기" width="24.2%"></a>
+  <a href="https://word-mail-automation.vercel.app"><img src="assets/btn/open.webp" alt="워드·메일 자동화 열기" width="24.2%"></a>
+</p>
+<br>
+<p align="center">
   <a href="01-존슨빌-브랏-광고/"><img src="assets/cards/01.webp" alt="01 존슨빌 광고: 지친 평일, 카톡 한 통, 토요일 옥상 바비큐. 존슨빌 브랏 한 입에 맥주 축제가 되는 41초 세로 광고 시안" width="49%"></a>
   <a href="02-WISE-STORE-앱-광고/"><img src="assets/cards/02.webp" alt="02 WISE STORE 앱 광고: 여러 편의점의 상품 정보를 한곳에 모아 보는 가상 앱을 소개하는 30초 모션그래픽 광고" width="49%"></a>
 </p>
