@@ -92,7 +92,7 @@
   <a href="13-SCRAPSHOT/"><img src="assets/btn/more.webp" alt="SCRAPSHOT 자세히 보기" width="24.2%"></a>
   <a href="https://scrap-city.deungbul.workers.dev/"><img src="assets/btn/open.webp" alt="SCRAPSHOT 열기" width="24.2%"></a>
   <a href="14-퇴마무쌍/"><img src="assets/btn/more.webp" alt="퇴마무쌍 자세히 보기" width="24.2%"></a>
-  <a href="14-퇴마무쌍/"><img src="assets/btn/private.webp" alt="퇴마무쌍 비공개 · 캡처만" width="24.2%"></a>
+  <a href="https://claude.ai/artifact/Tjfq7gr5nbtEP4Ha6CsFbz"><img src="assets/btn/open.webp" alt="퇴마무쌍 열기" width="24.2%"></a>
 </p>
 <br>
 <p align="center">

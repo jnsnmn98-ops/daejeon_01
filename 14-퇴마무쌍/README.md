@@ -12,7 +12,7 @@
 |---|---|
 | 분류 | 웹 게임 · 서바이버류 |
 | 만든 때 | 2026-11-27 ~ 12-07 |
-| 공개 | 저장소(toema-mussang)가 비공개이고 배포 주소가 없어서, 화면만 넣었어요 |
+| 공개 | [바로 해 보기 ↗](https://claude.ai/artifact/Tjfq7gr5nbtEP4Ha6CsFbz) (저장소 toema-mussang 은 비공개예요) |
 
 ## 넣은 것 (작업 기록 기준)
 
