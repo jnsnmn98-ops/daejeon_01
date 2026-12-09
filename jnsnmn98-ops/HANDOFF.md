@@ -3,6 +3,7 @@
 폰이나 클라우드에서 이어서 작업할 때 이 파일부터 읽는다. 작업을 마칠 때마다 갱신한다.
 
 ## 마지막 갱신
+- 2026-12-09: 17번 영상 납품 검수에 "자동 실수 찾기·참고 의견·대사 인식" 추가. 바른 표기·금지어는 안 채워도 됨(목록에 걸리면 불합격, 알아서 찾은 오타·이름 표기·위험 표현은 주의). 첫 3초·흐름·행동 유도·자막과 대사 차이·말 빠르기는 '참고 의견'으로 따로. 대사는 맥은 faster-whisper small(uv), 웹은 브라우저 안 Whisper base + silero VAD로 받아 적고, Claude에는 사진과 글자만 보냄. 웹 서버에 `api/review.js` 추가(하루 30번·한 사람 8번은 그대로, `vdc:{날짜}:review:` 로 따로 셈). 대사 있는 새 예시 `code/web/public/sample2.mp4`(가상 헬스장, 정답 `code/samples/테스트2_정답.md`). 공개 사이트 다시 배포함. 소개 글·화면 사진 3장·새 사진 `screen-4-notes.webp`·카드 17 갱신. `lib/prompts.js`=`web/api/_prompts.js`, `lib/review.js`=`web/public/review.js` 는 똑같이 유지해야 함.
 - 2026-12-09: 17번 프로젝트 "영상 납품 검수"를 저장소 첫 화면 맨 위 줄(16번 왼쪽)에 추가 (폴더 `17-영상-납품-검수/`, 카드 `assets/cards/17.webp`, 코드 `17-영상-납품-검수/code/`, 웹 체험판 코드 `code/web/`). 공개 사이트 https://video-delivery-check.vercel.app (Vercel 프로젝트 video-delivery-check, 키는 Vercel 환경 변수에만 있음). 하루 횟수는 워드·메일 도구와 같은 Upstash 저장소(mail-counter)에 `vdc:` 이름으로 셈 (2026-12-09 연결).
 - 2026-12-08: 16번 워드·메일 자동화에 "촬영 일정 캘린더 초대(.ics) 함께 보내기" 추가. 코드(`16-워드-메일-자동화/code/`)와 README 갱신, 공개 사이트에도 배포함.
 - 2026-12-08: 16번 프로젝트 "워드·메일 자동화"를 저장소 첫 화면 맨 위에 추가 (폴더 `16-워드-메일-자동화/`, 카드 `assets/cards/16.webp`, 코드 `16-워드-메일-자동화/code/`). 사용자 요청으로 readme.md 프로젝트 목록 맨 위에 넣음. 공개 사이트 https://word-mail-automation.vercel.app
