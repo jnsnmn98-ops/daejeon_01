@@ -11,9 +11,12 @@
 
 <!-- PROJECTS:START -->
 <p align="center">
+  <a href="17-영상-납품-검수/"><img src="assets/cards/17.webp" alt="17 영상 납품 검수: 광고·숏폼 영상을 보내기 전에 비율·길이·음량과 자막 오타를 짚어 주는 도구" width="49%"></a>
   <a href="16-워드-메일-자동화/"><img src="assets/cards/16.webp" alt="16 워드·메일 자동화: 엑셀 명단이나 메모 글로 사람마다 워드 문서를 만들어 메일로 보내는 촬영 현장 도구" width="49%"></a>
 </p>
 <p align="center">
+  <a href="17-영상-납품-검수/"><img src="assets/btn/more.webp" alt="영상 납품 검수 자세히 보기" width="24.2%"></a>
+  <a href="https://video-delivery-check.vercel.app"><img src="assets/btn/open.webp" alt="영상 납품 검수 열기" width="24.2%"></a>
   <a href="16-워드-메일-자동화/"><img src="assets/btn/more.webp" alt="워드·메일 자동화 자세히 보기" width="24.2%"></a>
   <a href="https://word-mail-automation.vercel.app"><img src="assets/btn/open.webp" alt="워드·메일 자동화 열기" width="24.2%"></a>
 </p>
