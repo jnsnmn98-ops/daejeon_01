@@ -14,7 +14,7 @@
 | 분류 | 브랜드 입점 제안서 |
 | 만든 때 | 2026-10-29 ~ 10-30 |
 | 바로 보기 | **[제안서 열기 ↗](https://glistening-nougat-673c3c.netlify.app/?channel=popup#slide-1)** |
-| 만든 방법 | Claude Code 에이전트 팀 키트([claude-team-kit](../jnsnmn98-ops/claude-team-kit/))로 조사, 디자인, 개발, 검수를 나눠 맡김 |
+| 만든 방법 | Claude Code 에이전트 팀 키트(비공개 저장소)로 조사, 디자인, 개발, 검수를 나눠 맡김 |
 
 ## 다섯 순간
 
@@ -39,4 +39,4 @@
 </p>
 <p><sub>공간이 하나의 제품 설명서가 되다. (팝업 공간)</sub> · <sub>체험의 다음 장은, 온라인에서.</sub></p>
 
-<sub>수업 과제 · 해당 브랜드와 무관(제3자 입점 제안 시안, 로지텍 공식 자료 아님). 인물은 실제 구매자 분석이 아닌 기획 가설이고, 인물 사진과 팝업 공간 그림은 AI로 만든 이미지예요. 예전 덱 파일 저장본은 [jnsnmn98-ops/claude-team-kit/proposal/deck-final.html](../jnsnmn98-ops/claude-team-kit/proposal/deck-final.html)에 그대로 있어요.</sub>
+<sub>수업 과제 · 해당 브랜드와 무관(제3자 입점 제안 시안, 로지텍 공식 자료 아님). 인물은 실제 구매자 분석이 아닌 기획 가설이고, 인물 사진과 팝업 공간 그림은 AI로 만든 이미지예요.</sub>

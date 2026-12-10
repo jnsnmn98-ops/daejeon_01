@@ -12,7 +12,7 @@
 |---|---|
 | 분류 | 웹 도구 · 업무 자동화 |
 | 바로 보기 | **[도구 열기 ↗](https://word-mail-automation.vercel.app)** · 로그인 없이 예시 데이터로 바로 해 볼 수 있어요 |
-| 코드 | [code/](code/) |
+| 코드 | 비공개 저장소로 옮겼어요 (보고 싶으시면 연락 주세요) |
 | 만든 것 | React · TypeScript · Vite, Vercel 서버리스 함수, docxtemplater, Claude API, Resend, Gmail API |
 
 ## 이렇게 써요

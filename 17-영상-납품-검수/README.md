@@ -17,7 +17,7 @@
 |---|---|
 | 분류 | 웹 도구 · 영상 검수 |
 | 바로 보기 | **[도구 열기 ↗](https://video-delivery-check.vercel.app)** · **대사 있는 예시로 해 보기**를 누르면 영상 없이도 바로 결과를 볼 수 있어요 |
-| 코드 | [code/](code/) (맥용 도구) · [code/web/](code/web/) (웹 체험판) |
+| 코드 | 맥용 도구와 웹 체험판 코드는 비공개 저장소로 옮겼어요 (보고 싶으시면 연락 주세요) |
 | 만든 것 | Node.js, ffmpeg(맥용), Web Audio · Canvas(웹), Whisper(맥: faster-whisper, 웹: transformers.js), Vercel 서버리스 함수, Claude API |
 
 ## 이렇게 써요
