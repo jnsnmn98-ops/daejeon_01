@@ -32,24 +32,26 @@ Envato 영상 템플릿과 prompt-motion의 영상 레퍼런스를 보고 연출
 |---|---|
 | 분류 | 모션그래픽 광고 · 30초 11편 · 가로 16:9 |
 | 만든 때 | 2026-12-21 ~ 12-23 |
-| 영상 | 아래 [영상 파일](#영상-파일) · 각 30초, 1920×1080 60fps, 소리 있음 |
+| 영상 | [웹에서 바로 보기](https://jnsnmn98-ops.github.io/daejeon_01/watch/) · 파일은 아래 [영상 파일](#영상-파일) · 각 30초, 1920×1080 60fps, 소리 있음 |
 | 만든 방법 | Claude Code와 함께 HTML 캔버스(원근 3D 카메라·모션 블러)로 장면을 짜고 → Python(numpy)으로 배경음·효과음 합성 → 헤드리스 크롬으로 한 프레임씩 그려 ffmpeg로 묶음. 8번 볕은 그래픽 카드(WebGL)로 빛과 그림자를 계산, 9번 칠은 물감이 섞이는 장면만 WebGL. 10번 싹은 천을 WebGL 격자 판으로 그리고, 음악은 VidAssets 음원. 11번 타닥은 평면 캔버스에 한글 입력기(두벌식 조합)를 직접 짜서 글자를 침 |
 
 ## 영상 파일
 
-| 광고 | 파일 |
-|---|---|
-| GOYO ONE · 무선 이어폰 | [GOYO_ONE_이어폰_광고_30초.mp4](GOYO_ONE_이어폰_광고_30초.mp4) · 29MB |
-| DALLIM 01 · 러닝화 | [DALLIM_01_러닝화_광고_30초.mp4](DALLIM_01_러닝화_광고_30초.mp4) · 27MB |
-| CHALNA X1 · 카메라 | [CHALNA_X1_카메라_광고_30초.mp4](CHALNA_X1_카메라_광고_30초.mp4) · 35MB |
-| GYEOL · 전자책 리더 | [GYEOL_전자책리더_광고_30초.mp4](GYEOL_전자책리더_광고_30초.mp4) · 24MB |
-| 닿 DAH · 여행 통역 앱 | [DAH_여행통역앱_광고_30초.mp4](DAH_여행통역앱_광고_30초.mp4) · 38MB |
-| 갬 GAEM · 날씨 앱 | [GAEM_날씨앱_광고_30초.mp4](GAEM_날씨앱_광고_30초.mp4) · 20MB |
-| 흥 HEUNG · 음악 앱 | [HEUNG_음악앱_광고_30초.mp4](HEUNG_음악앱_광고_30초.mp4) · 20MB |
-| 볕 BYEOT · 조명 | [BYEOT_조명_광고_30초.mp4](BYEOT_조명_광고_30초.mp4) · 17MB |
-| 칠 CHIL · 페인트 | [CHIL_페인트_광고_30초.mp4](CHIL_페인트_광고_30초.mp4) · 30MB |
-| 싹 SSAK · 세탁 수거 앱 | [SSAK_세탁수거앱_광고_30초.mp4](SSAK_세탁수거앱_광고_30초.mp4) · 31MB |
-| 타닥 TADAK · 기계식 키보드 | [TADAK_키보드_광고_30초.mp4](TADAK_키보드_광고_30초.mp4) · 23MB |
+**[▶ 웹에서 바로 보기](https://jnsnmn98-ops.github.io/daejeon_01/watch/)** · 내려받지 않고 11편을 이어서 볼 수 있어요. 아래 표의 '보기'는 그 편부터 열려요.
+
+| 광고 | 바로 보기 | 파일 |
+|---|---|---|
+| GOYO ONE · 무선 이어폰 | [▶ 보기](https://jnsnmn98-ops.github.io/daejeon_01/watch/#goyo) | [GOYO_ONE_이어폰_광고_30초.mp4](GOYO_ONE_이어폰_광고_30초.mp4) · 29MB |
+| DALLIM 01 · 러닝화 | [▶ 보기](https://jnsnmn98-ops.github.io/daejeon_01/watch/#dallim) | [DALLIM_01_러닝화_광고_30초.mp4](DALLIM_01_러닝화_광고_30초.mp4) · 27MB |
+| CHALNA X1 · 카메라 | [▶ 보기](https://jnsnmn98-ops.github.io/daejeon_01/watch/#chalna) | [CHALNA_X1_카메라_광고_30초.mp4](CHALNA_X1_카메라_광고_30초.mp4) · 35MB |
+| GYEOL · 전자책 리더 | [▶ 보기](https://jnsnmn98-ops.github.io/daejeon_01/watch/#gyeol) | [GYEOL_전자책리더_광고_30초.mp4](GYEOL_전자책리더_광고_30초.mp4) · 24MB |
+| 닿 DAH · 여행 통역 앱 | [▶ 보기](https://jnsnmn98-ops.github.io/daejeon_01/watch/#dah) | [DAH_여행통역앱_광고_30초.mp4](DAH_여행통역앱_광고_30초.mp4) · 38MB |
+| 갬 GAEM · 날씨 앱 | [▶ 보기](https://jnsnmn98-ops.github.io/daejeon_01/watch/#gaem) | [GAEM_날씨앱_광고_30초.mp4](GAEM_날씨앱_광고_30초.mp4) · 20MB |
+| 흥 HEUNG · 음악 앱 | [▶ 보기](https://jnsnmn98-ops.github.io/daejeon_01/watch/#heung) | [HEUNG_음악앱_광고_30초.mp4](HEUNG_음악앱_광고_30초.mp4) · 20MB |
+| 볕 BYEOT · 조명 | [▶ 보기](https://jnsnmn98-ops.github.io/daejeon_01/watch/#byeot) | [BYEOT_조명_광고_30초.mp4](BYEOT_조명_광고_30초.mp4) · 17MB |
+| 칠 CHIL · 페인트 | [▶ 보기](https://jnsnmn98-ops.github.io/daejeon_01/watch/#chil) | [CHIL_페인트_광고_30초.mp4](CHIL_페인트_광고_30초.mp4) · 30MB |
+| 싹 SSAK · 세탁 수거 앱 | [▶ 보기](https://jnsnmn98-ops.github.io/daejeon_01/watch/#ssak) | [SSAK_세탁수거앱_광고_30초.mp4](SSAK_세탁수거앱_광고_30초.mp4) · 31MB |
+| 타닥 TADAK · 기계식 키보드 | [▶ 보기](https://jnsnmn98-ops.github.io/daejeon_01/watch/#tadak) | [TADAK_키보드_광고_30초.mp4](TADAK_키보드_광고_30초.mp4) · 23MB |
 
 ## 1. GOYO ONE <sub>세상의 볼륨을 줄이다 · 무선 이어폰</sub>
 

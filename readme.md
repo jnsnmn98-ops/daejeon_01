@@ -40,7 +40,7 @@
   <a href="05-종이의집-타이틀-오프닝/"><img src="assets/btn/more.webp" alt="종이의 집 오프닝 자세히 보기" width="24.2%"></a>
   <a href="https://youtu.be/-HqFn5ehohw"><img src="assets/btn/yt.webp" alt="종이의 집 오프닝 유튜브에서 보기" width="24.2%"></a>
   <a href="06-타이포-모션그래픽-광고/"><img src="assets/btn/more.webp" alt="타이포 모션그래픽 광고 11편 자세히 보기" width="24.2%"></a>
-  <a href="06-타이포-모션그래픽-광고/#영상-파일"><img src="assets/btn/video.webp" alt="타이포 모션그래픽 광고 11편 영상 파일 받기" width="24.2%"></a>
+  <a href="https://jnsnmn98-ops.github.io/daejeon_01/watch/"><img src="assets/btn/watch.webp" alt="타이포 모션그래픽 광고 11편 웹에서 바로 보기" width="24.2%"></a>
 </p>
 <br>
 <p align="center">
