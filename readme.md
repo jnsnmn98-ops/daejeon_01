@@ -34,13 +34,13 @@
 <br>
 <p align="center">
   <a href="05-종이의집-타이틀-오프닝/"><img src="assets/cards/05.webp" alt="05 종이의 집 오프닝: 넷플릭스 시리즈 종이의 집: 공동경제구역의 오프닝을 다시 만든 50초 모션그래픽" width="49%"></a>
-  <a href="06-타이포-모션그래픽-광고/"><img src="assets/cards/06.webp" alt="06 타이포 모션그래픽 광고 12편: 가상 브랜드의 이어폰·러닝화·카메라·전자책 리더·통역 앱·날씨 앱·음악 앱·조명·페인트·세탁 수거 앱·기계식 키보드·줄서기 앱을 실사 없이 글자와 카메라 움직임만으로 보여 주는 30초 광고 열두 편" width="49%"></a>
+  <a href="06-타이포-모션그래픽-광고/"><img src="assets/cards/06.webp" alt="06 타이포 모션그래픽 광고 13편: 가상 브랜드의 이어폰·러닝화·카메라·전자책 리더·통역 앱·날씨 앱·음악 앱·조명·페인트·세탁 수거 앱·기계식 키보드·줄서기 앱·맞춤법 교정 앱을 실사 없이 글자와 카메라 움직임만으로 보여 주는 30초 광고 열세 편" width="49%"></a>
 </p>
 <p align="center">
   <a href="05-종이의집-타이틀-오프닝/"><img src="assets/btn/more.webp" alt="종이의 집 오프닝 자세히 보기" width="24.2%"></a>
   <a href="https://youtu.be/-HqFn5ehohw"><img src="assets/btn/yt.webp" alt="종이의 집 오프닝 유튜브에서 보기" width="24.2%"></a>
-  <a href="06-타이포-모션그래픽-광고/"><img src="assets/btn/more.webp" alt="타이포 모션그래픽 광고 12편 자세히 보기" width="24.2%"></a>
-  <a href="https://jnsnmn98-ops.github.io/daejeon_01/watch/"><img src="assets/btn/watch.webp" alt="타이포 모션그래픽 광고 12편 웹에서 바로 보기" width="24.2%"></a>
+  <a href="06-타이포-모션그래픽-광고/"><img src="assets/btn/more.webp" alt="타이포 모션그래픽 광고 13편 자세히 보기" width="24.2%"></a>
+  <a href="https://jnsnmn98-ops.github.io/daejeon_01/watch/"><img src="assets/btn/watch.webp" alt="타이포 모션그래픽 광고 13편 웹에서 바로 보기" width="24.2%"></a>
 </p>
 <br>
 <p align="center">
