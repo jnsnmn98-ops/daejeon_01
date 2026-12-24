@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>광고영상 제작 작업실 시연 영상 · 바로 보기</title>
+<meta name="description" content="남의 광고를 참고해 영상 처음 3초를 정하고 쇼츠 전체 콘티까지 짜는 작업실을 써 보는 5분 39초 시연 영상이에요. 소리 없음, 자막 있음.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="광고영상 제작 작업실 시연 영상 · 바로 보기">
+<meta property="og:description" content="첫 3초를 정하고 전체 콘티까지 짜는 작업실, 5분 39초 시연 영상 (소리 없음, 자막 있음)">
+<meta property="og:url" content="https://jnsnmn98-ops.github.io/daejeon_01/watch/studio/">
+<meta property="og:image" content="https://jnsnmn98-ops.github.io/daejeon_01/watch/studio/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23111114'/%3E%3Ccircle cx='16' cy='16' r='6' fill='%23D42A1E'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+:root { --ink: #111114; --sub: #55555C; --mute: #9A9AA2; --line: #E5E5E9; --red: #D42A1E; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { color-scheme: light; -webkit-text-size-adjust: 100%; }
+body { background: #fff; color: var(--ink); line-height: 1.5; word-break: keep-all; -webkit-font-smoothing: antialiased;
+  font-family: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", system-ui, sans-serif; }
+a { color: inherit; }
+.wrap { max-width: 1120px; margin: 0 auto; padding: 22px 24px 64px; }
+.top { display: flex; justify-content: space-between; gap: 16px; font-size: 15px; font-weight: 600; }
+.top a { text-decoration: none; color: var(--sub); padding: 6px 0; }
+.top a:hover { color: var(--ink); }
+
+header { padding: 34px 0 26px; }
+.cat { display: flex; align-items: baseline; gap: 12px; font-size: 17px; font-weight: 500; color: var(--mute); }
+.cat b { color: var(--red); font-weight: 800; font-size: 19px; letter-spacing: .02em; }
+h1 { font-size: clamp(28px, 5.2vw, 46px); line-height: 1.16; font-weight: 800; letter-spacing: -.028em; margin-top: 8px; }
+.desc { margin-top: 14px; max-width: 44em; font-size: clamp(16px, 2vw, 19px); line-height: 1.6; font-weight: 500; color: var(--sub); text-wrap: pretty; }
+
+.screen { background: #0B0B0D; border-radius: 20px; overflow: hidden; aspect-ratio: 16 / 9; }
+.screen video { display: block; width: 100%; height: 100%; background: #0B0B0D; }
+.now { display: flex; align-items: center; justify-content: space-between; gap: 18px; padding: 18px 2px 0; }
+.meta { font-size: 16px; font-weight: 500; color: var(--sub); }
+.meta b { color: var(--ink); font-weight: 700; }
+.acts { display: flex; flex-wrap: wrap; gap: 8px; }
+.btn { display: inline-flex; align-items: center; gap: 8px; height: 46px; padding: 0 20px; border-radius: 23px; border: 1.5px solid var(--ink); background: #fff; color: var(--ink);
+  font-size: 16px; font-weight: 700; text-decoration: none; white-space: nowrap; }
+.btn.dot::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--red); }
+.btn.dark { background: var(--ink); color: #fff; }
+.btn:hover { background: var(--ink); color: #fff; }
+.btn.dark:hover { background: #fff; color: var(--ink); }
+
+.about { margin-top: 44px; padding-top: 22px; border-top: 1px solid var(--line); }
+.about h2 { font-size: 20px; font-weight: 800; letter-spacing: -.02em; }
+.steps { list-style: none; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px 18px; margin-top: 16px; counter-reset: s; }
+.steps li { counter-increment: s; padding: 16px 18px 18px; border-radius: 14px; box-shadow: 0 0 0 1px var(--line); }
+.steps li::before { content: "0" counter(s); display: block; font-size: 14px; font-weight: 800; color: var(--red); letter-spacing: .02em; }
+.steps b { display: block; margin-top: 4px; font-size: 17px; font-weight: 700; letter-spacing: -.015em; }
+.steps span { display: block; margin-top: 4px; font-size: 14.5px; line-height: 1.6; color: var(--sub); }
+
+footer { margin-top: 48px; padding-top: 22px; border-top: 1px solid var(--line); font-size: 14.5px; line-height: 1.7; color: var(--mute); }
+footer a { color: var(--sub); text-underline-offset: 3px; }
+footer p + p { margin-top: 6px; }
+:focus-visible { outline: 3px solid var(--red); outline-offset: 3px; border-radius: 6px; }
+
+@media (max-width: 900px) { .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 640px) {
+  .wrap { padding: 16px 16px 48px; }
+  header { padding: 22px 0 20px; }
+  .screen { border-radius: 14px; }
+  .now { flex-direction: column; align-items: flex-start; gap: 14px; }
+  .steps { grid-template-columns: minmax(0, 1fr); gap: 10px; }
+  .about { margin-top: 32px; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav class="top" aria-label="포트폴리오로 가는 길">
+    <a href="https://github.com/jnsnmn98-ops/daejeon_01">← 포트폴리오 전체</a>
+    <a href="https://github.com/jnsnmn98-ops/daejeon_01/tree/main/07-광고영상-제작-작업실#readme">작업 소개 보기 ↗</a>
+  </nav>
+
+  <header>
+    <p class="cat"><b>07</b><span>AI 도구 · 광고 영상</span></p>
+    <h1>광고영상 제작 작업실 시연 영상</h1>
+    <p class="desc">남의 광고를 참고해 영상 처음 3초(후킹)를 정하고, 쇼츠 전체 촬영 계획(콘티)까지 짜는 작업실을 써 보는 영상이에요. 소리는 없고 자막으로 설명해요.</p>
+  </header>
+
+  <main>
+    <div class="screen">
+      <video controls playsinline preload="metadata" poster="poster.webp" src="../../07-광고영상-제작-작업실/시연영상_자막있음.mp4" aria-label="광고영상 제작 작업실 시연 영상, 5분 39초, 소리 없음"></video>
+    </div>
+    <div class="now">
+      <p class="meta"><b>5분 39초</b> · 소리 없음 · 자막 있음</p>
+      <div class="acts">
+        <a class="btn dark" href="https://claude.ai/artifact/9n9eLnq8bKQxhgsb1G9C7U">작업실 열기 ↗</a>
+        <a class="btn dot" href="../../07-광고영상-제작-작업실/시연영상_자막있음.mp4" download>파일 받기</a>
+      </div>
+    </div>
+
+    <section class="about" aria-labelledby="st">
+      <h2 id="st">작업실의 여섯 단계</h2>
+      <ol class="steps">
+        <li><b>광고 조사</b><span>경쟁 브랜드를 골라 두면, 조사할 때마다 새 광고와 바뀐 시작 방식을 모아 줘요.</span></li>
+        <li><b>광고 서랍</b><span>모은 광고를 업종, 형식, 첫 화면으로 골라 봐요.</span></li>
+        <li><b>첫 3초 만들기</b><span>제품과 타깃을 적고, 참고 광고를 담고, 후보 3개 가운데 하나를 촬영 카드로 확정해요.</span></li>
+        <li><b>전체 영상 콘티</b><span>길이와 영상 틀을 고르면 컷이 나뉘어요. 스토리보드와 현장 콘티로 봐요.</span></li>
+        <li><b>광고주 평가</b><span>Claude가 광고주가 되어 점수와 고칠 점을 줘요.</span></li>
+        <li><b>팀 공유</b><span>팀별로 촬영 점검, 회의록, 광고주 질문지를 같이 쓰고, 팀장이 카드에 피드백해요.</span></li>
+      </ol>
+    </section>
+  </main>
+
+  <footer>
+    <p>화면 속 이름(김하나, 박팀장)은 가명이고 데이터는 예시예요. 광고는 Meta 광고 라이브러리의 공개 광고이며 해당 브랜드와 관계없어요. 반론·광고주 평가는 저장해 둔 Claude 결과 예시예요.</p>
+    <p>화면 설명과 아직 안 된 것은 <a href="https://github.com/jnsnmn98-ops/daejeon_01/tree/main/07-광고영상-제작-작업실#readme">GitHub의 작업 소개</a>에 있어요.</p>
+  </footer>
+</div>
+</body>
+</html>

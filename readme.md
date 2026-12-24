@@ -16,7 +16,7 @@
 </p>
 <p align="center">
   <a href="01-존슨빌-브랏-광고/"><img src="assets/btn/more.webp" alt="존슨빌 광고 자세히 보기" width="24.2%"></a>
-  <a href="01-존슨빌-브랏-광고/존슨빌_브랏_광고_41초.mp4"><img src="assets/btn/video.webp" alt="존슨빌 광고 영상 파일 받기" width="24.2%"></a>
+  <a href="https://jnsnmn98-ops.github.io/daejeon_01/watch/johnsonville/"><img src="assets/btn/watch.webp" alt="존슨빌 광고 웹에서 바로 보기" width="24.2%"></a>
   <a href="02-WISE-STORE-앱-광고/"><img src="assets/btn/more.webp" alt="WISE STORE 앱 광고 자세히 보기" width="24.2%"></a>
   <a href="https://youtu.be/7v-jHQIdMHA"><img src="assets/btn/yt.webp" alt="WISE STORE 앱 광고 유튜브에서 보기" width="24.2%"></a>
 </p>
