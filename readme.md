@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="만들고, 써 보고, 고친 것들. K-뉴딜 아카데미 · CJ올리브네트웍스 AX Native Bootcamp 1기에서 만든 프로젝트 14개와 그 전에 만든 모션그래픽 영상 4편" width="100%">
+  <img src="assets/banner.svg" alt="만들고, 써 보고, 고친 것들. K-뉴딜 아카데미 · CJ올리브네트웍스 AX Native Bootcamp 1기에서 만든 프로젝트 15개와 그 전에 만든 모션그래픽 영상 4편" width="100%">
 </p>
 
 <p align="center">
@@ -55,57 +55,65 @@
 </p>
 <br>
 <p align="center">
-  <a href="09-워드-메일-자동화/"><img src="assets/cards/09.webp" alt="09 워드·메일 자동화: 엑셀 명단이나 메모 글로 사람마다 워드 문서를 만들어 메일로 보내는 촬영 현장 도구" width="49%"></a>
-  <a href="10-한끗-팀-해커톤/"><img src="assets/cards/10.webp" alt="10 한끗: 알바 제안을 받은 청년에게, 지원이 줄어든 뒤 실제로 남는 돈을 계산해 주는 서비스" width="49%"></a>
+  <a href="09-마케터-글-검수기/"><img src="assets/cards/09.webp" alt="09 마케터 글 검수기: 광고 문구나 SNS 글을 붙여 넣으면 맞춤법·이름·광고 표현을 빨간 펜으로 짚어 주는 도구" width="49%"></a>
+  <a href="10-워드-메일-자동화/"><img src="assets/cards/10.webp" alt="10 워드·메일 자동화: 엑셀 명단이나 메모 글로 사람마다 워드 문서를 만들어 메일로 보내는 촬영 현장 도구" width="49%"></a>
 </p>
 <p align="center">
-  <a href="09-워드-메일-자동화/"><img src="assets/btn/more.webp" alt="워드·메일 자동화 자세히 보기" width="24.2%"></a>
+  <a href="09-마케터-글-검수기/"><img src="assets/btn/more.webp" alt="마케터 글 검수기 자세히 보기" width="24.2%"></a>
+  <a href="https://marketer-copy-check.vercel.app"><img src="assets/btn/open.webp" alt="마케터 글 검수기 열기" width="24.2%"></a>
+  <a href="10-워드-메일-자동화/"><img src="assets/btn/more.webp" alt="워드·메일 자동화 자세히 보기" width="24.2%"></a>
   <a href="https://word-mail-automation.vercel.app"><img src="assets/btn/open.webp" alt="워드·메일 자동화 열기" width="24.2%"></a>
-  <a href="10-한끗-팀-해커톤/"><img src="assets/btn/more.webp" alt="한끗 자세히 보기" width="24.2%"></a>
+</p>
+<br>
+<p align="center">
+  <a href="11-한끗-팀-해커톤/"><img src="assets/cards/11.webp" alt="11 한끗: 알바 제안을 받은 청년에게, 지원이 줄어든 뒤 실제로 남는 돈을 계산해 주는 서비스" width="49%"></a>
+  <a href="12-영상-에이전트-팀/"><img src="assets/cards/12.webp" alt="12 영상 에이전트 팀: 디렉터 하나와 전문 에이전트 11개가 광고 영상을 기획하는 팀, 일한 기록을 다시 보는 관제실" width="49%"></a>
+</p>
+<p align="center">
+  <a href="11-한끗-팀-해커톤/"><img src="assets/btn/more.webp" alt="한끗 자세히 보기" width="24.2%"></a>
   <a href="https://jihosw.github.io/Hackathon/"><img src="assets/btn/open.webp" alt="한끗 열기" width="24.2%"></a>
-</p>
-<br>
-<p align="center">
-  <a href="11-영상-에이전트-팀/"><img src="assets/cards/11.webp" alt="11 영상 에이전트 팀: 디렉터 하나와 전문 에이전트 11개가 광고 영상을 기획하는 팀, 일한 기록을 다시 보는 관제실" width="49%"></a>
-  <a href="12-메디큐브-포트폴리오/"><img src="assets/cards/12.webp" alt="12 메디큐브 제로 모공 패드: 리뷰 약 160건, 인터뷰, 브랜드 광고 20개로 타깃을 찾고 숏폼 소재까지 이어 간 포트폴리오" width="49%"></a>
-</p>
-<p align="center">
-  <a href="11-영상-에이전트-팀/"><img src="assets/btn/more.webp" alt="영상 에이전트 팀 자세히 보기" width="24.2%"></a>
+  <a href="12-영상-에이전트-팀/"><img src="assets/btn/more.webp" alt="영상 에이전트 팀 자세히 보기" width="24.2%"></a>
   <a href="https://jnsnmn98-ops.github.io/agent-ops-dashboard/"><img src="assets/btn/open.webp" alt="영상 에이전트 팀 열기" width="24.2%"></a>
-  <a href="12-메디큐브-포트폴리오/"><img src="assets/btn/more.webp" alt="메디큐브 제로 모공 패드 자세히 보기" width="24.2%"></a>
-  <a href="12-메디큐브-포트폴리오/"><img src="assets/btn/private.webp" alt="메디큐브 제로 모공 패드 비공개 · 캡처만" width="24.2%"></a>
 </p>
 <br>
 <p align="center">
-  <a href="13-스너글-숏폼-기획서/"><img src="assets/cards/13.webp" alt="13 두 손, 다른 박자: 스너글 섬유탈취제를 손마다 다른 박자로 보여 주는 15초 숏폼 촬영 기획서와 시안 영상" width="49%"></a>
-  <a href="14-ORBIT-로지텍-제안서/"><img src="assets/cards/14.webp" alt="14 ORBIT: 로지텍 제품 24개를 하루의 다섯 순간으로 묶어, 오프라인 팝업과 온라인 입점으로 제안하는 15장짜리 웹 제안서" width="49%"></a>
+  <a href="13-메디큐브-포트폴리오/"><img src="assets/cards/13.webp" alt="13 메디큐브 제로 모공 패드: 리뷰 약 160건, 인터뷰, 브랜드 광고 20개로 타깃을 찾고 숏폼 소재까지 이어 간 포트폴리오" width="49%"></a>
+  <a href="14-스너글-숏폼-기획서/"><img src="assets/cards/14.webp" alt="14 두 손, 다른 박자: 스너글 섬유탈취제를 손마다 다른 박자로 보여 주는 15초 숏폼 촬영 기획서와 시안 영상" width="49%"></a>
 </p>
 <p align="center">
-  <a href="13-스너글-숏폼-기획서/"><img src="assets/btn/more.webp" alt="두 손, 다른 박자 자세히 보기" width="24.2%"></a>
+  <a href="13-메디큐브-포트폴리오/"><img src="assets/btn/more.webp" alt="메디큐브 제로 모공 패드 자세히 보기" width="24.2%"></a>
+  <a href="13-메디큐브-포트폴리오/"><img src="assets/btn/private.webp" alt="메디큐브 제로 모공 패드 비공개 · 캡처만" width="24.2%"></a>
+  <a href="14-스너글-숏폼-기획서/"><img src="assets/btn/more.webp" alt="두 손, 다른 박자 자세히 보기" width="24.2%"></a>
   <a href="https://claude.ai/artifact/8gmi8EPEua8waTtYNdU1Ry"><img src="assets/btn/open.webp" alt="두 손, 다른 박자 열기" width="24.2%"></a>
-  <a href="14-ORBIT-로지텍-제안서/"><img src="assets/btn/more.webp" alt="ORBIT 자세히 보기" width="24.2%"></a>
+</p>
+<br>
+<p align="center">
+  <a href="15-ORBIT-로지텍-제안서/"><img src="assets/cards/15.webp" alt="15 ORBIT: 로지텍 제품 24개를 하루의 다섯 순간으로 묶어, 오프라인 팝업과 온라인 입점으로 제안하는 15장짜리 웹 제안서" width="49%"></a>
+  <a href="16-블로그-카드뉴스/"><img src="assets/cards/16.webp" alt="16 블로그 · 카드뉴스: 조사, 글쓰기, 이미지, 마무리를 에이전트에게 나눠 맡겨 만드는 블로그 글과 인스타 카드뉴스" width="49%"></a>
+</p>
+<p align="center">
+  <a href="15-ORBIT-로지텍-제안서/"><img src="assets/btn/more.webp" alt="ORBIT 자세히 보기" width="24.2%"></a>
   <a href="https://glistening-nougat-673c3c.netlify.app/?channel=popup#slide-1"><img src="assets/btn/open.webp" alt="ORBIT 열기" width="24.2%"></a>
-</p>
-<br>
-<p align="center">
-  <a href="15-블로그-카드뉴스/"><img src="assets/cards/15.webp" alt="15 블로그 · 카드뉴스: 조사, 글쓰기, 이미지, 마무리를 에이전트에게 나눠 맡겨 만드는 블로그 글과 인스타 카드뉴스" width="49%"></a>
-  <a href="16-SCRAPSHOT/"><img src="assets/cards/16.webp" alt="16 SCRAPSHOT: 반 친구들과 실시간 순위로 겨루는 오락실식 횡스크롤 런앤건 슈팅" width="49%"></a>
-</p>
-<p align="center">
-  <a href="15-블로그-카드뉴스/"><img src="assets/btn/more.webp" alt="블로그 · 카드뉴스 자세히 보기" width="24.2%"></a>
+  <a href="16-블로그-카드뉴스/"><img src="assets/btn/more.webp" alt="블로그 · 카드뉴스 자세히 보기" width="24.2%"></a>
   <a href="https://github.com/jnsnmn98-ops/blog"><img src="assets/btn/repo.webp" alt="블로그 · 카드뉴스 저장소 열기" width="24.2%"></a>
-  <a href="16-SCRAPSHOT/"><img src="assets/btn/more.webp" alt="SCRAPSHOT 자세히 보기" width="24.2%"></a>
-  <a href="https://scrap-city.deungbul.workers.dev/"><img src="assets/btn/open.webp" alt="SCRAPSHOT 열기" width="24.2%"></a>
 </p>
 <br>
 <p align="center">
-  <a href="17-퇴마무쌍/"><img src="assets/cards/17.webp" alt="17 퇴마무쌍: 자동으로 공격하며 동틀 때까지 버티는 픽셀 아트 서바이버류 웹게임" width="49%"></a>
-  <a href="18-등불지기-키우기/"><img src="assets/cards/18.webp" alt="18 등불지기 키우기: 작은 빛 하나가 거대한 여정이 되는 픽셀 방치형 성장 게임, 구글 로그인과 공유 랭킹" width="49%"></a>
+  <a href="17-SCRAPSHOT/"><img src="assets/cards/17.webp" alt="17 SCRAPSHOT: 반 친구들과 실시간 순위로 겨루는 오락실식 횡스크롤 런앤건 슈팅" width="49%"></a>
+  <a href="18-퇴마무쌍/"><img src="assets/cards/18.webp" alt="18 퇴마무쌍: 자동으로 공격하며 동틀 때까지 버티는 픽셀 아트 서바이버류 웹게임" width="49%"></a>
 </p>
 <p align="center">
-  <a href="17-퇴마무쌍/"><img src="assets/btn/more.webp" alt="퇴마무쌍 자세히 보기" width="24.2%"></a>
+  <a href="17-SCRAPSHOT/"><img src="assets/btn/more.webp" alt="SCRAPSHOT 자세히 보기" width="24.2%"></a>
+  <a href="https://scrap-city.deungbul.workers.dev/"><img src="assets/btn/open.webp" alt="SCRAPSHOT 열기" width="24.2%"></a>
+  <a href="18-퇴마무쌍/"><img src="assets/btn/more.webp" alt="퇴마무쌍 자세히 보기" width="24.2%"></a>
   <a href="https://claude.ai/artifact/Tjfq7gr5nbtEP4Ha6CsFbz"><img src="assets/btn/open.webp" alt="퇴마무쌍 열기" width="24.2%"></a>
-  <a href="18-등불지기-키우기/"><img src="assets/btn/more.webp" alt="등불지기 키우기 자세히 보기" width="24.2%"></a>
+</p>
+<br>
+<p align="center">
+  <a href="19-등불지기-키우기/"><img src="assets/cards/19.webp" alt="19 등불지기 키우기: 작은 빛 하나가 거대한 여정이 되는 픽셀 방치형 성장 게임, 구글 로그인과 공유 랭킹" width="49%"></a>
+</p>
+<p align="center">
+  <a href="19-등불지기-키우기/"><img src="assets/btn/more.webp" alt="등불지기 키우기 자세히 보기" width="24.2%"></a>
   <a href="https://lantern-keeper-idle.deungbul.workers.dev/"><img src="assets/btn/open.webp" alt="등불지기 키우기 열기" width="24.2%"></a>
 </p>
 <br>
