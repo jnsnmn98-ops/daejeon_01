@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  수업하면서 만든 프로젝트와, 그 전에 만든 모션그래픽 영상(02~05)을 한곳에 모았어요. 카드를 누르면 그 프로젝트 폴더로 가요. 07번 트렌드.zip은 인스타그램으로 바로 가요.<br>
+  수업하면서 만든 프로젝트와, 그 전에 만든 모션그래픽 영상(04~07)을 한곳에 모았어요. 카드를 누르면 그 프로젝트 폴더로 가요. 03번 트렌드.zip은 인스타그램으로 바로 가요.<br>
   <sub><b>열기 ↗</b>는 지금 바로 써 볼 수 있는 공개 페이지, <b>비공개 · 캡처만</b>은 화면과 소개만 있는 프로젝트, <b>유튜브 ↗</b>는 유튜브에 올린 영상, <b>인스타 보기 ↗</b>는 인스타그램 계정이에요.</sub>
 </p>
 
@@ -12,44 +12,44 @@
 <!-- PROJECTS:START -->
 <p align="center">
   <a href="01-존슨빌-브랏-광고/"><img src="assets/cards/01.webp" alt="01 존슨빌 광고: 지친 평일, 카톡 한 통, 토요일 옥상 바비큐. 존슨빌 브랏 한 입에 맥주 축제가 되는 41초 세로 광고 시안" width="49%"></a>
-  <a href="02-WISE-STORE-앱-광고/"><img src="assets/cards/02.webp" alt="02 WISE STORE 앱 광고: 여러 편의점의 상품 정보를 한곳에 모아 보는 가상 앱을 소개하는 30초 모션그래픽 광고" width="49%"></a>
+  <a href="02-타이포-모션그래픽-광고/"><img src="assets/cards/02.webp" alt="02 타이포 모션그래픽 광고 15편: 가상 브랜드의 이어폰·러닝화·카메라·전자책 리더·통역 앱·날씨 앱·음악 앱·조명·페인트·세탁 수거 앱·기계식 키보드·줄서기 앱·맞춤법 교정 앱·모임 정산 앱·유리폰을 글자와 카메라 움직임으로 보여 주는 30초 광고 열다섯 편(유리폰은 AI 영상 + 3D)" width="49%"></a>
 </p>
 <p align="center">
   <a href="01-존슨빌-브랏-광고/"><img src="assets/btn/more.webp" alt="존슨빌 광고 자세히 보기" width="24.2%"></a>
   <a href="https://jnsnmn98-ops.github.io/daejeon_01/watch/johnsonville/"><img src="assets/btn/watch.webp" alt="존슨빌 광고 웹에서 바로 보기" width="24.2%"></a>
-  <a href="02-WISE-STORE-앱-광고/"><img src="assets/btn/more.webp" alt="WISE STORE 앱 광고 자세히 보기" width="24.2%"></a>
-  <a href="https://youtu.be/7v-jHQIdMHA"><img src="assets/btn/yt.webp" alt="WISE STORE 앱 광고 유튜브에서 보기" width="24.2%"></a>
-</p>
-<br>
-<p align="center">
-  <a href="03-청년도전지원사업-홍보영상/"><img src="assets/cards/03.webp" alt="03 청년도전지원사업 홍보 영상: 지원 대상과 참여수당, 지역별 현황을 일러스트와 지도로 풀어낸 1분 47초 모션그래픽" width="49%"></a>
-  <a href="04-소방-시민안전-공모전/"><img src="assets/cards/04.webp" alt="04 소방 시민안전 공모전: 119 장난 전화를 이제는 멈춰야 할 때라고 말하는 19초 모션그래픽" width="49%"></a>
-</p>
-<p align="center">
-  <a href="03-청년도전지원사업-홍보영상/"><img src="assets/btn/more.webp" alt="청년도전지원사업 홍보 영상 자세히 보기" width="24.2%"></a>
-  <a href="https://youtu.be/rbkrOSu-d04"><img src="assets/btn/yt.webp" alt="청년도전지원사업 홍보 영상 유튜브에서 보기" width="24.2%"></a>
-  <a href="04-소방-시민안전-공모전/"><img src="assets/btn/more.webp" alt="소방 시민안전 공모전 자세히 보기" width="24.2%"></a>
-  <a href="https://youtu.be/_DnkUpwv-oU"><img src="assets/btn/yt.webp" alt="소방 시민안전 공모전 유튜브에서 보기" width="24.2%"></a>
-</p>
-<br>
-<p align="center">
-  <a href="05-종이의집-타이틀-오프닝/"><img src="assets/cards/05.webp" alt="05 종이의 집 오프닝: 넷플릭스 시리즈 종이의 집: 공동경제구역의 오프닝을 다시 만든 50초 모션그래픽" width="49%"></a>
-  <a href="06-타이포-모션그래픽-광고/"><img src="assets/cards/06.webp" alt="06 타이포 모션그래픽 광고 15편: 가상 브랜드의 이어폰·러닝화·카메라·전자책 리더·통역 앱·날씨 앱·음악 앱·조명·페인트·세탁 수거 앱·기계식 키보드·줄서기 앱·맞춤법 교정 앱·모임 정산 앱·유리폰을 글자와 카메라 움직임으로 보여 주는 30초 광고 열다섯 편(유리폰은 AI 영상 + 3D)" width="49%"></a>
-</p>
-<p align="center">
-  <a href="05-종이의집-타이틀-오프닝/"><img src="assets/btn/more.webp" alt="종이의 집 오프닝 자세히 보기" width="24.2%"></a>
-  <a href="https://youtu.be/-HqFn5ehohw"><img src="assets/btn/yt.webp" alt="종이의 집 오프닝 유튜브에서 보기" width="24.2%"></a>
-  <a href="06-타이포-모션그래픽-광고/"><img src="assets/btn/more.webp" alt="타이포 모션그래픽 광고 15편 자세히 보기" width="24.2%"></a>
+  <a href="02-타이포-모션그래픽-광고/"><img src="assets/btn/more.webp" alt="타이포 모션그래픽 광고 15편 자세히 보기" width="24.2%"></a>
   <a href="https://jnsnmn98-ops.github.io/daejeon_01/watch/"><img src="assets/btn/watch.webp" alt="타이포 모션그래픽 광고 15편 웹에서 바로 보기" width="24.2%"></a>
 </p>
 <br>
 <p align="center">
-  <a href="https://www.instagram.com/trend.zip.kr_/"><img src="assets/cards/07.webp" alt="07 트렌드.zip 인스타그램: 세상에 없는 브랜드를 30초 쇼츠로 광고하는 연재 없는광고.zip과 카드뉴스를 올리는 인스타 계정. 누르면 인스타그램으로 가요" width="49%"></a>
+  <a href="https://www.instagram.com/trend.zip.kr_/"><img src="assets/cards/03.webp" alt="03 트렌드.zip 인스타그램: 세상에 없는 브랜드를 30초 쇼츠로 광고하는 연재 없는광고.zip과 카드뉴스를 올리는 인스타 계정. 누르면 인스타그램으로 가요" width="49%"></a>
+  <a href="04-WISE-STORE-앱-광고/"><img src="assets/cards/04.webp" alt="04 WISE STORE 앱 광고: 여러 편의점의 상품 정보를 한곳에 모아 보는 가상 앱을 소개하는 30초 모션그래픽 광고" width="49%"></a>
+</p>
+<p align="center">
+  <a href="03-트렌드zip-인스타그램/"><img src="assets/btn/more.webp" alt="트렌드.zip 인스타그램 자세히 보기" width="24.2%"></a>
+  <a href="https://www.instagram.com/trend.zip.kr_/"><img src="assets/btn/insta.webp" alt="트렌드.zip 인스타그램 열기" width="24.2%"></a>
+  <a href="04-WISE-STORE-앱-광고/"><img src="assets/btn/more.webp" alt="WISE STORE 앱 광고 자세히 보기" width="24.2%"></a>
+  <a href="https://youtu.be/7v-jHQIdMHA"><img src="assets/btn/yt.webp" alt="WISE STORE 앱 광고 유튜브에서 보기" width="24.2%"></a>
+</p>
+<br>
+<p align="center">
+  <a href="05-청년도전지원사업-홍보영상/"><img src="assets/cards/05.webp" alt="05 청년도전지원사업 홍보 영상: 지원 대상과 참여수당, 지역별 현황을 일러스트와 지도로 풀어낸 1분 47초 모션그래픽" width="49%"></a>
+  <a href="06-소방-시민안전-공모전/"><img src="assets/cards/06.webp" alt="06 소방 시민안전 공모전: 119 장난 전화를 이제는 멈춰야 할 때라고 말하는 19초 모션그래픽" width="49%"></a>
+</p>
+<p align="center">
+  <a href="05-청년도전지원사업-홍보영상/"><img src="assets/btn/more.webp" alt="청년도전지원사업 홍보 영상 자세히 보기" width="24.2%"></a>
+  <a href="https://youtu.be/rbkrOSu-d04"><img src="assets/btn/yt.webp" alt="청년도전지원사업 홍보 영상 유튜브에서 보기" width="24.2%"></a>
+  <a href="06-소방-시민안전-공모전/"><img src="assets/btn/more.webp" alt="소방 시민안전 공모전 자세히 보기" width="24.2%"></a>
+  <a href="https://youtu.be/_DnkUpwv-oU"><img src="assets/btn/yt.webp" alt="소방 시민안전 공모전 유튜브에서 보기" width="24.2%"></a>
+</p>
+<br>
+<p align="center">
+  <a href="07-종이의집-타이틀-오프닝/"><img src="assets/cards/07.webp" alt="07 종이의 집 오프닝: 넷플릭스 시리즈 종이의 집: 공동경제구역의 오프닝을 다시 만든 50초 모션그래픽" width="49%"></a>
   <a href="08-광고영상-제작-작업실/"><img src="assets/cards/08.webp" alt="08 광고영상 제작 작업실: 남의 광고를 참고해 첫 3초를 정하고, 전체 콘티까지 짜서 팀장과 함께 쓰는 작업실" width="49%"></a>
 </p>
 <p align="center">
-  <a href="07-트렌드zip-인스타그램/"><img src="assets/btn/more.webp" alt="트렌드.zip 인스타그램 자세히 보기" width="24.2%"></a>
-  <a href="https://www.instagram.com/trend.zip.kr_/"><img src="assets/btn/insta.webp" alt="트렌드.zip 인스타그램 열기" width="24.2%"></a>
+  <a href="07-종이의집-타이틀-오프닝/"><img src="assets/btn/more.webp" alt="종이의 집 오프닝 자세히 보기" width="24.2%"></a>
+  <a href="https://youtu.be/-HqFn5ehohw"><img src="assets/btn/yt.webp" alt="종이의 집 오프닝 유튜브에서 보기" width="24.2%"></a>
   <a href="08-광고영상-제작-작업실/"><img src="assets/btn/more.webp" alt="광고영상 제작 작업실 자세히 보기" width="24.2%"></a>
   <a href="https://claude.ai/artifact/9n9eLnq8bKQxhgsb1G9C7U"><img src="assets/btn/open.webp" alt="광고영상 제작 작업실 열기" width="24.2%"></a>
 </p>
