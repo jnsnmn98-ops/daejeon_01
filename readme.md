@@ -3,8 +3,8 @@
 </p>
 
 <p align="center">
-  수업하면서 만든 프로젝트와, 그 전에 만든 모션그래픽 영상(02~05)을 한곳에 모았어요. 카드를 누르면 그 프로젝트 폴더로 가요.<br>
-  <sub><b>열기 ↗</b>는 지금 바로 써 볼 수 있는 공개 페이지, <b>비공개 · 캡처만</b>은 화면과 소개만 있는 프로젝트, <b>유튜브 ↗</b>는 유튜브에 올린 영상이에요.</sub>
+  수업하면서 만든 프로젝트와, 그 전에 만든 모션그래픽 영상(02~05)을 한곳에 모았어요. 카드를 누르면 그 프로젝트 폴더로 가요. 07번 트렌드.zip은 인스타그램으로 바로 가요.<br>
+  <sub><b>열기 ↗</b>는 지금 바로 써 볼 수 있는 공개 페이지, <b>비공개 · 캡처만</b>은 화면과 소개만 있는 프로젝트, <b>유튜브 ↗</b>는 유튜브에 올린 영상, <b>인스타 보기 ↗</b>는 인스타그램 계정이에요.</sub>
 </p>
 
 <br>
@@ -44,58 +44,58 @@
 </p>
 <br>
 <p align="center">
-  <a href="07-광고영상-제작-작업실/"><img src="assets/cards/07.webp" alt="07 광고영상 제작 작업실: 남의 광고를 참고해 첫 3초를 정하고, 전체 콘티까지 짜서 팀장과 함께 쓰는 작업실" width="49%"></a>
-  <a href="08-영상-납품-검수/"><img src="assets/cards/08.webp" alt="08 영상 납품 검수: 보내기 전에 컷·색·소리·자막 실수를 짚고, 고치는 법까지 알려 주는 도구" width="49%"></a>
+  <a href="https://www.instagram.com/trend.zip.kr_/"><img src="assets/cards/07.webp" alt="07 트렌드.zip 인스타그램: 세상에 없는 브랜드를 30초 쇼츠로 광고하는 연재 없는광고.zip과 카드뉴스를 올리는 인스타 계정. 누르면 인스타그램으로 가요" width="49%"></a>
+  <a href="08-광고영상-제작-작업실/"><img src="assets/cards/08.webp" alt="08 광고영상 제작 작업실: 남의 광고를 참고해 첫 3초를 정하고, 전체 콘티까지 짜서 팀장과 함께 쓰는 작업실" width="49%"></a>
 </p>
 <p align="center">
-  <a href="07-광고영상-제작-작업실/"><img src="assets/btn/more.webp" alt="광고영상 제작 작업실 자세히 보기" width="24.2%"></a>
+  <a href="07-트렌드zip-인스타그램/"><img src="assets/btn/more.webp" alt="트렌드.zip 인스타그램 자세히 보기" width="24.2%"></a>
+  <a href="https://www.instagram.com/trend.zip.kr_/"><img src="assets/btn/insta.webp" alt="트렌드.zip 인스타그램 열기" width="24.2%"></a>
+  <a href="08-광고영상-제작-작업실/"><img src="assets/btn/more.webp" alt="광고영상 제작 작업실 자세히 보기" width="24.2%"></a>
   <a href="https://claude.ai/artifact/9n9eLnq8bKQxhgsb1G9C7U"><img src="assets/btn/open.webp" alt="광고영상 제작 작업실 열기" width="24.2%"></a>
-  <a href="08-영상-납품-검수/"><img src="assets/btn/more.webp" alt="영상 납품 검수 자세히 보기" width="24.2%"></a>
+</p>
+<br>
+<p align="center">
+  <a href="09-영상-납품-검수/"><img src="assets/cards/09.webp" alt="09 영상 납품 검수: 보내기 전에 컷·색·소리·자막 실수를 짚고, 고치는 법까지 알려 주는 도구" width="49%"></a>
+  <a href="10-마케터-글-검수기/"><img src="assets/cards/10.webp" alt="10 마케터 글 검수기: 광고 문구나 SNS 글을 붙여 넣으면 맞춤법·이름·광고 표현을 빨간 펜으로 짚어 주는 도구" width="49%"></a>
+</p>
+<p align="center">
+  <a href="09-영상-납품-검수/"><img src="assets/btn/more.webp" alt="영상 납품 검수 자세히 보기" width="24.2%"></a>
   <a href="https://video-delivery-check.vercel.app"><img src="assets/btn/open.webp" alt="영상 납품 검수 열기" width="24.2%"></a>
-</p>
-<br>
-<p align="center">
-  <a href="09-마케터-글-검수기/"><img src="assets/cards/09.webp" alt="09 마케터 글 검수기: 광고 문구나 SNS 글을 붙여 넣으면 맞춤법·이름·광고 표현을 빨간 펜으로 짚어 주는 도구" width="49%"></a>
-  <a href="10-워드-메일-자동화/"><img src="assets/cards/10.webp" alt="10 워드·메일 자동화: 엑셀 명단이나 메모 글로 사람마다 워드 문서를 만들어 메일로 보내는 촬영 현장 도구" width="49%"></a>
-</p>
-<p align="center">
-  <a href="09-마케터-글-검수기/"><img src="assets/btn/more.webp" alt="마케터 글 검수기 자세히 보기" width="24.2%"></a>
+  <a href="10-마케터-글-검수기/"><img src="assets/btn/more.webp" alt="마케터 글 검수기 자세히 보기" width="24.2%"></a>
   <a href="https://marketer-copy-check.vercel.app"><img src="assets/btn/open.webp" alt="마케터 글 검수기 열기" width="24.2%"></a>
-  <a href="10-워드-메일-자동화/"><img src="assets/btn/more.webp" alt="워드·메일 자동화 자세히 보기" width="24.2%"></a>
+</p>
+<br>
+<p align="center">
+  <a href="11-워드-메일-자동화/"><img src="assets/cards/11.webp" alt="11 워드·메일 자동화: 엑셀 명단이나 메모 글로 사람마다 워드 문서를 만들어 메일로 보내는 촬영 현장 도구" width="49%"></a>
+  <a href="12-한끗-팀-해커톤/"><img src="assets/cards/12.webp" alt="12 한끗: 알바 제안을 받은 청년에게, 지원이 줄어든 뒤 실제로 남는 돈을 계산해 주는 서비스" width="49%"></a>
+</p>
+<p align="center">
+  <a href="11-워드-메일-자동화/"><img src="assets/btn/more.webp" alt="워드·메일 자동화 자세히 보기" width="24.2%"></a>
   <a href="https://word-mail-automation.vercel.app"><img src="assets/btn/open.webp" alt="워드·메일 자동화 열기" width="24.2%"></a>
-</p>
-<br>
-<p align="center">
-  <a href="11-한끗-팀-해커톤/"><img src="assets/cards/11.webp" alt="11 한끗: 알바 제안을 받은 청년에게, 지원이 줄어든 뒤 실제로 남는 돈을 계산해 주는 서비스" width="49%"></a>
-  <a href="12-영상-에이전트-팀/"><img src="assets/cards/12.webp" alt="12 영상 에이전트 팀: 디렉터 하나와 전문 에이전트 11개가 광고 영상을 기획하는 팀, 일한 기록을 다시 보는 관제실" width="49%"></a>
-</p>
-<p align="center">
-  <a href="11-한끗-팀-해커톤/"><img src="assets/btn/more.webp" alt="한끗 자세히 보기" width="24.2%"></a>
+  <a href="12-한끗-팀-해커톤/"><img src="assets/btn/more.webp" alt="한끗 자세히 보기" width="24.2%"></a>
   <a href="https://jihosw.github.io/Hackathon/"><img src="assets/btn/open.webp" alt="한끗 열기" width="24.2%"></a>
-  <a href="12-영상-에이전트-팀/"><img src="assets/btn/more.webp" alt="영상 에이전트 팀 자세히 보기" width="24.2%"></a>
+</p>
+<br>
+<p align="center">
+  <a href="13-영상-에이전트-팀/"><img src="assets/cards/13.webp" alt="13 영상 에이전트 팀: 디렉터 하나와 전문 에이전트 11개가 광고 영상을 기획하는 팀, 일한 기록을 다시 보는 관제실" width="49%"></a>
+  <a href="14-메디큐브-포트폴리오/"><img src="assets/cards/14.webp" alt="14 메디큐브 제로 모공 패드: 리뷰 약 160건, 인터뷰, 브랜드 광고 20개로 타깃을 찾고 숏폼 소재까지 이어 간 포트폴리오" width="49%"></a>
+</p>
+<p align="center">
+  <a href="13-영상-에이전트-팀/"><img src="assets/btn/more.webp" alt="영상 에이전트 팀 자세히 보기" width="24.2%"></a>
   <a href="https://jnsnmn98-ops.github.io/agent-ops-dashboard/"><img src="assets/btn/open.webp" alt="영상 에이전트 팀 열기" width="24.2%"></a>
+  <a href="14-메디큐브-포트폴리오/"><img src="assets/btn/more.webp" alt="메디큐브 제로 모공 패드 자세히 보기" width="24.2%"></a>
+  <a href="14-메디큐브-포트폴리오/"><img src="assets/btn/private.webp" alt="메디큐브 제로 모공 패드 비공개 · 캡처만" width="24.2%"></a>
 </p>
 <br>
 <p align="center">
-  <a href="13-메디큐브-포트폴리오/"><img src="assets/cards/13.webp" alt="13 메디큐브 제로 모공 패드: 리뷰 약 160건, 인터뷰, 브랜드 광고 20개로 타깃을 찾고 숏폼 소재까지 이어 간 포트폴리오" width="49%"></a>
-  <a href="14-스너글-숏폼-기획서/"><img src="assets/cards/14.webp" alt="14 두 손, 다른 박자: 스너글 섬유탈취제를 손마다 다른 박자로 보여 주는 15초 숏폼 촬영 기획서와 시안 영상" width="49%"></a>
+  <a href="15-스너글-숏폼-기획서/"><img src="assets/cards/15.webp" alt="15 두 손, 다른 박자: 스너글 섬유탈취제를 손마다 다른 박자로 보여 주는 15초 숏폼 촬영 기획서와 시안 영상" width="49%"></a>
+  <a href="16-ORBIT-로지텍-제안서/"><img src="assets/cards/16.webp" alt="16 ORBIT: 로지텍 제품 24개를 하루의 다섯 순간으로 묶어, 오프라인 팝업과 온라인 입점으로 제안하는 15장짜리 웹 제안서" width="49%"></a>
 </p>
 <p align="center">
-  <a href="13-메디큐브-포트폴리오/"><img src="assets/btn/more.webp" alt="메디큐브 제로 모공 패드 자세히 보기" width="24.2%"></a>
-  <a href="13-메디큐브-포트폴리오/"><img src="assets/btn/private.webp" alt="메디큐브 제로 모공 패드 비공개 · 캡처만" width="24.2%"></a>
-  <a href="14-스너글-숏폼-기획서/"><img src="assets/btn/more.webp" alt="두 손, 다른 박자 자세히 보기" width="24.2%"></a>
+  <a href="15-스너글-숏폼-기획서/"><img src="assets/btn/more.webp" alt="두 손, 다른 박자 자세히 보기" width="24.2%"></a>
   <a href="https://claude.ai/artifact/8gmi8EPEua8waTtYNdU1Ry"><img src="assets/btn/open.webp" alt="두 손, 다른 박자 열기" width="24.2%"></a>
-</p>
-<br>
-<p align="center">
-  <a href="15-ORBIT-로지텍-제안서/"><img src="assets/cards/15.webp" alt="15 ORBIT: 로지텍 제품 24개를 하루의 다섯 순간으로 묶어, 오프라인 팝업과 온라인 입점으로 제안하는 15장짜리 웹 제안서" width="49%"></a>
-  <a href="16-블로그-카드뉴스/"><img src="assets/cards/16.webp" alt="16 블로그 · 카드뉴스: 조사, 글쓰기, 이미지, 마무리를 에이전트에게 나눠 맡겨 만드는 블로그 글과 인스타 카드뉴스" width="49%"></a>
-</p>
-<p align="center">
-  <a href="15-ORBIT-로지텍-제안서/"><img src="assets/btn/more.webp" alt="ORBIT 자세히 보기" width="24.2%"></a>
+  <a href="16-ORBIT-로지텍-제안서/"><img src="assets/btn/more.webp" alt="ORBIT 자세히 보기" width="24.2%"></a>
   <a href="https://glistening-nougat-673c3c.netlify.app/?channel=popup#slide-1"><img src="assets/btn/open.webp" alt="ORBIT 열기" width="24.2%"></a>
-  <a href="16-블로그-카드뉴스/"><img src="assets/btn/more.webp" alt="블로그 · 카드뉴스 자세히 보기" width="24.2%"></a>
-  <a href="https://github.com/jnsnmn98-ops/blog"><img src="assets/btn/repo.webp" alt="블로그 · 카드뉴스 저장소 열기" width="24.2%"></a>
 </p>
 <br>
 <p align="center">
